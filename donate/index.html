@@ -98,8 +98,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #F4
 .done .spark{animation:spk 1.5s ease-out both}@keyframes spk{0%{opacity:0;translate:0 120px}25%{opacity:1}100%{opacity:0;translate:0 -46px}}
 .done .halo{opacity:1;stroke-width:3;filter:drop-shadow(0 0 10px rgba(255,214,140,.9))}
 .pickstar{transition:transform .2s ease}.pickstar:hover{transform:translateY(-3px) scale(1.08)}
-.strike{background:linear-gradient(#F4836F,#F4836F) 0 56%/100% 2px no-repeat}
-@supports (animation-timeline:view()){.strike{animation:strike linear both;animation-timeline:view();animation-range:cover 18% cover 42%}@keyframes strike{from{background-size:0 2px}to{background-size:100% 2px}}}
+.strike{background:linear-gradient(#F4836F,#F4836F) 0 56%/100% 2px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sky .star{cursor:pointer;transition:fill 1.6s ease,stroke 1.6s ease,filter 1.6s ease,transform .6s ease}
 .sky .star:hover{fill:#FFE7B8;stroke:#FFE7B8;filter:drop-shadow(0 0 9px rgba(255,214,140,.95))!important;transform:scale(1.35) rotate(14deg);transition-duration:.08s}
 .note{transform-origin:50% -60px;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}.note:hover{transform:rotate(0deg)!important}
@@ -210,7 +209,7 @@ x-if{display:contents}x-if[hidden]{display:none}[data-page=donate] .intro,.seen 
 <div style="flex: 0 1 320px">
 <p style="margin: 0 0 14px; font: 600 14px Poppins, sans-serif; color: #FFE7B8">The next academic year begins in</p>
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
-<div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="15">90</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">days</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="16">11</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">hours</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="17">04</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">minutes</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="18">50</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">seconds</div></div>
+<div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="15">90</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">days</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="16">11</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">hours</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="17">03</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">minutes</div></div><div><div style="font: 700 30px Poppins, sans-serif; line-height: 1; font-variant-numeric: tabular-nums" data-b="18">14</div><div style="font-size: 13px; color: #DCE0F0; margin-top: 6px">seconds</div></div>
 </div>
 </div>
 </div>
